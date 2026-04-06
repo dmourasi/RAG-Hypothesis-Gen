@@ -1,0 +1,60 @@
+# Pastas de sistema do R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Mídias e Fotos (Onde estão os 6.7 GB da GoPro)
+fotografias/
+artigos*interessantes/
+Projeto/apresentação/
+Projeto/apresentacao/
+
+# Dados Pesados (Onde estão os 3.4 GB)
+Projeto/Dados*abertos/
+Projeto/4.*POPs*LSA*UFPE/
+Projeto/propostas/
+
+# Modelagem (Ignorar dados e resultados pesados, mas SALVAR os scripts .R)
+Projeto/Modelagem/dados/
+Projeto/Modelagem/resultados/
+Projeto/Modelagem/resultados1/
+
+# Resultados gerados (arquivos grandes gerados pelo R)
+resultados/
+dados/
+
+
+# Extensões Proibidas (Segurança extra para qualquer pasta)
+*.zip
+*.rar
+*.7z
+*.MP4
+*.LRV
+*.THM
+*.tiff
+*.tif
+*.JPG
+*.pdf
+*.docx
+*.doc
+*.pngs
+*.png
+*.jpg
+*.jpeg
+*.html
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.csv
+*.log
+
+# --- SEGURANÇA E AMBIENTE PYTHON ---
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/
